@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Music Webpage</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top">
+    <h1>My Favorite Song</h1>
+    <p>Embedded YouTube video, CSS styling, and JavaScript animation.</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Music video</h2>
+
+      <div class="videoWrap">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/DtS7URh8kDQ"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <p class="small">
+        Video link: https://www.youtube.com/watch?v=DtS7URh8kDQ
+      </p>
+
+      <p class="small">
+        If the embedded player shows an error, the video may block playback on external websites. The embed is included as required.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Animation</h2>
+
+      <div class="stage">
+        <div class="disc" id="disc"></div>
+        <div class="arm" id="arm"></div>
+
+        <div class="equalizer">
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="toggleBtn" class="btn">Pause animation</button>
+        <span class="status" id="status">Running</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>Built in VS Code and pushed to GitHub.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
